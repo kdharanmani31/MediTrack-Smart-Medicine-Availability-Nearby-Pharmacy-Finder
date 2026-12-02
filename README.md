@@ -1,0 +1,2 @@
+# MediTrack-Smart-Medicine-Availability-Nearby-Pharmacy-Finder
+People often visit multiple pharmacies to find a particular medicine. They waste time because they don't know which nearby pharmacies have it available.           Build a web application that allows users to search for medicines and find nearby registered pharmacies that report having them in stock.                                     
